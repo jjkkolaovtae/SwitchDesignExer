@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch statement</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <div class="container-fluid mt-3">
+        <div class="card bg-warning">
+            <div class="card-img" id="cardimg"></div>
+            <div class="card-body">
+                <h1 class="card-title">Happy <span id="holiday"></span>!</h1>
+                <div class="card-text">It is currently Year: <span id="year"></span> | Month: <span id="month"></span> | Day: <span id="dateforweb"></span></div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        let year = new Date();
+        let yeardate = year.getFullYear();
+
+        let event = new Date();
+        let eventMonth;
+        switch(event.getMonth()){
+            case 0:
+                eventMonth = "Winter";
+                break;
+
+            case 1:
+                eventMonth = "Winter";
+                break;
+
+            case 2:
+                eventMonth = "Spring";
+                break;
+            
+            case 3:
+                eventMonth = "Spring";
+                break;
+
+            case 4:
+                eventMonth = "Spring";
+                break;
+
+            case 5:
+                eventMonth = "Summer";
+                break;
+
+            case 6:
+                eventMonth = "Summer";
+                break;
+
+            case 7:
+                eventMonth = "Summer";
+                break;
+
+            case 8:
+                eventMonth = "Autumn";
+                break;
+            
+            case 9:
+                eventMonth = "Autumn";
+                break;
+
+            case 10:
+                eventMonth = "Autumn";
+                break;
+
+            case 11:
+                eventMonth = "Winter";
+                break;
+            
+        }
+
+        let month = new Date();
+        let monthmonth;
+        switch(month.getMonth()){
+            case 0:
+                monthmonth = "Janunary";
+                break;
+
+            case 1:
+                monthmonth = "Febuary";
+                break;
+
+            case 2:
+                monthmonth = "March";
+                break;
+            
+            case 3:
+                monthmonth = "April";
+                break;
+
+            case 4:
+                monthmonth = "May";
+                break;
+
+            case 5:
+                monthmonth = "June";
+                break;
+
+            case 6:
+                monthmonth = "July";
+                break;
+
+            case 7:
+                monthmonth = "August";
+                break;
+
+            case 8:
+                monthmonth = "September";
+                break;
+            
+            case 9:
+                monthmonth = "October";
+                break;
+
+            case 10:
+                monthmonth = "November";
+                break;
+
+            case 11:
+                monthmonth = "December";
+                break;
+            
+        }
+
+        let day = new Date();
+        let date;
+        switch(day.getDay()){
+            case 0:
+                date = "Sunday";
+                break;
+
+            case 1:
+                date = "Monday";
+                break;
+
+            case 2:
+                date = "Tuesday";
+                break;
+            
+            case 3:
+                date = "Wednesday";
+                break;
+
+            case 4:
+                date = "Thursday";
+                break;
+
+            case 5:
+                date = "Friday";
+                break;
+
+            case 6:
+                date = "Saturday";
+                break;
+            
+        }
+
+        console.log(date);
+
+        // event id 
+        document.getElementById("holiday").innerHTML = eventMonth;
+        document.getElementById("month").innerHTML = monthmonth;
+        document.getElementById("dateforweb").innerHTML = date;
+        document.getElementById("year").innerHTML = yeardate;
+
+    </script>
+</body>
+</html>
